@@ -1,4 +1,4 @@
-Welcome to the miPrimerRepo wiki!
+# Welcome to the miPrimerRepo wiki!
 
 ## Índice de navegación
 
